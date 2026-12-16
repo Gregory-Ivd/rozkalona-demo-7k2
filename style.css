@@ -202,3 +202,4 @@ nav.menu{gap:20px}
 .weld-banner.used .weld-hint{opacity:0}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:0}.hero-text{display:contents}.hero .eyebrow{order:1}.hero h1{order:2}.hero p.lead{order:3}.weld-banner{order:4;justify-self:stretch;max-width:none;aspect-ratio:4/3;margin:0 0 26px}.hero .cta{order:5}.hero .facts{order:6}}
 .vid{display:block;width:100%;max-width:300px;aspect-ratio:9/16;border:0;border-radius:12px;background:#1d2025;margin-bottom:20px}
+.vids{display:flex;flex-wrap:wrap;gap:16px}.vids .vid{flex:0 1 300px}
