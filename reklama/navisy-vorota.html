@@ -16,13 +16,16 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-BFSEK5499T');
+gtag('config', 'AW-879053567');
 window.trackLead = function (what) {
   gtag('event', 'generate_lead', { item_name: what || '' });
+  gtag('event', 'conversion', { send_to: 'AW-879053567/vObBCP3Q3s8dEP-VlaMD' });
 };
 document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('a[href^="tel:"]');
   if (!a) return;
   gtag('event', 'phone_click', { link_url: a.getAttribute('href') });
+  gtag('event', 'conversion', { send_to: 'AW-879053567/jOa7CKnf5s8dEP-VlaMD' });
 });
 </script>
 
