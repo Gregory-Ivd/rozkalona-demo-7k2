@@ -17,5 +17,6 @@
 - [Головна](https://rozkalona.com.ua/): усі послуги, як працюємо, географія, часті запитання
 - [Навіси](https://rozkalona.com.ua/navisy.html): навіси для авто, техніки, терас, СТО, складських майданчиків
 - [Ворота й паркани](https://rozkalona.com.ua/vorota-parkany.html): розпашні й відкатні ворота, хвіртки, паркани
+- [Зварювальні роботи](https://rozkalona.com.ua/zvaryuvannya.html): каркаси, ферми, перила, козирки, ворота
 - [Ангари й склади](https://rozkalona.com.ua/angary.html): ангари, склади, зерносховища, агроприміщення
 - [Об'єкти](https://rozkalona.com.ua/obyekty.html): фото наших робіт
