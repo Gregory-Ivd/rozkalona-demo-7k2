@@ -38,7 +38,7 @@ document.addEventListener('click', function (e) {
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Oswald:wght@500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=20261216a">
+<link rel="stylesheet" href="/style.css?v=20261227a">
 <link rel="icon" type="image/svg+xml" href="/img/logo-icon.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-48.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -191,13 +191,7 @@ document.addEventListener('click', function (e) {
     <p id="quiz-out" aria-live="polite"></p>
   </div>
 
-  <div class="box" id="zayavka">
-    <h2 style="margin-top:0">Розрахунок під ваш об’єкт</h2>
-    <p>Паша: <a href="tel:+380982279532">098 227 95 32</a> · <a href="viber://chat?number=%2B380982279532">Viber</a> · <a href="https://t.me/+380982279532">Telegram</a> · <a href="https://wa.me/380982279532">WhatsApp</a></p>
-    <p><a class="btn" href="/angary.html#zayavka">Розрахунок</a></p>
-  </div>
 
-  <p>Читайте також: <a href="/statti.html">Усі статті</a> · <a href="/angary.html">Ангари й склади під ключ</a> · <a href="/obyekty.html">Наші об’єкти</a></p>
 </article>
 <script src="/player.js?v=20261227b" defer></script>
 <script>
@@ -212,6 +206,40 @@ document.querySelectorAll('.quiz button').forEach(function (b) {
 });
 </script>
 
+<style>
+.calc-wrap{max-width:750px;margin:0 auto;padding:0 20px 56px;font-size:18px;line-height:1.65}
+.calc-wrap .calc{margin:0 0 28px;scroll-margin-top:84px}
+.calc-wrap .calc h2{color:#fff;font-size:clamp(23px,3.4vw,30px)}
+.calc-wrap .calc .calc-out{font-weight:700;color:var(--spark);margin:12px 0 0}
+@media(max-width:480px){.calc-wrap .calc .row3{grid-template-columns:1fr}}
+@media print{.calc-wrap{display:none}}
+</style>
+<div class="calc-wrap">
+<form class="formbox calc" id="zayavka" data-what="Ангар (калькулятор у статті)" novalidate>
+  <h2 style="margin:0 0 8px">Калькулятор і заявка</h2>
+  <p>Введіть розміри, побачите площу. Залиште номер, і Паша порахує ціну.</p>
+  <div class="row3">
+    <div><label>Довжина, м</label><input type="text" name="len" inputmode="decimal"></div>
+    <div><label>Ширина, м</label><input type="text" name="wid" inputmode="decimal"></div>
+    <div><label>Висота, м</label><input type="text" name="hei" inputmode="decimal"></div>
+  </div>
+  <p class="calc-out" aria-live="polite"></p>
+  <label>Для чого</label>
+  <select><option>Склад</option><option>Зерносховище</option><option>Техніка, майстерня, СТО</option><option>Виробництво</option><option>Тварини, агро</option><option>Інше</option></select>
+  <label>Покриття</label>
+  <select><option>Холодний, профнастил</option><option>Утеплений, сендвіч-панелі</option><option>Ще не знаю</option></select>
+  <label>Місто або область</label><input type="text">
+  <label>Ім'я</label><input type="text" autocomplete="name">
+  <label>Телефон</label><input type="tel" autocomplete="tel" inputmode="tel">
+  <button class="btn" type="submit">Надіслати заявку</button>
+  <div class="demo-note" aria-live="polite"></div>
+  <p style="margin:14px 0 0">Або напишіть Паші: <a href="tel:+380982279532">098 227 95 32</a> · <a href="viber://chat?number=%2B380982279532">Viber</a> · <a href="https://t.me/+380982279532">Telegram</a> · <a href="https://wa.me/380982279532">WhatsApp</a></p>
+</form>
+
+<p>Читайте також: <a href="/statti.html">Усі статті</a> · <a href="/angary.html">Ангари й склади під ключ</a> · <a href="/obyekty.html">Наші об’єкти</a></p>
+</div>
+<script src="/calc.js?v=20261227a" defer></script>
+
 
 <footer>
   <div class="wrap">
@@ -221,6 +249,6 @@ document.querySelectorAll('.quiz button').forEach(function (b) {
   </div>
 </footer>
 <div class="mbar"><a href="#zayavka">Розрахунок</a><a class="b" href="/">Головна</a></div>
-<script src="/form.js?v=20261216a"></script>
+<script src="/form.js?v=20261227a"></script>
 </body>
 </html>

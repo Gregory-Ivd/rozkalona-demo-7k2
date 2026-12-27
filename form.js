@@ -7,7 +7,7 @@
     return m ? "+38" + m[1] : null;
   }
   var ENDPOINT = "https://script.google.com/macros/s/AKfycbycP3Tdwf7Us-5VkDC5uXWlJs9_Cn8TNtYk2g1tvB9Ry_ugOCZnBWQWJ8bWy96x38P8/exec";
-  var MAP = { "Ім'я": "name", "Телефон": "phone", "Що потрібно": "what", "Розміри або опис": "details", "Коментар (необов'язково)": "details", "Місто або область": "where", "Для чого": "extra", "Довжина, м": "extra", "Ширина, м": "extra", "Висота, м": "extra" };
+  var MAP = { "Ім'я": "name", "Телефон": "phone", "Що потрібно": "what", "Розміри або опис": "details", "Коментар (необов'язково)": "details", "Місто або область": "where", "Для чого": "extra", "Покриття": "extra", "Довжина, м": "extra", "Ширина, м": "extra", "Висота, м": "extra" };
   document.querySelectorAll("form.formbox").forEach(function (form) {
     var note = form.querySelector(".demo-note");
     var btn = form.querySelector("button[type=submit]");
